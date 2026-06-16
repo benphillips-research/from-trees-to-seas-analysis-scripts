@@ -1,0 +1,46 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Local configuration
+.env
+config.local.*
+
+# Outputs and generated files
+outputs/
+output/
+analysis_outputs/
+reports/
+figures/
+Figures/
+cache/
+logs/
+
+# Spatial and large data products
+*.gpkg
+*.gdb/
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.tif
+*.tiff
+*.vrt
+*.grd
+*.gri
+*.nc
+
+# Temporary files
+*.tmp
+*.temp
+*.aux.xml
+.DS_Store
+Thumbs.db
+
+# R package/build artefacts
+*.tar.gz
+.Rcheck/
+renv/library/
